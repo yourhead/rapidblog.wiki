@@ -1,38 +1,38 @@
 
-####[RapidBlog 2.06]()
+####[RapidBlog 2.06](https://github.com/yourhead/rapidblog/raw/archive/downloads/RapidBlog_2.06.dmg)
 Smallish bug fixes
 You can now control the 'summary' section from the Blogger web interface! Just set the 'page jump' where you want the summary to end (see here)
 
-####[RapidBlog 2.04]() - Nov 2, 2011
+####[RapidBlog 2.04](https://github.com/yourhead/rapidblog/raw/archive/downloads/RapidBlog_2.04.dmg) - Nov 2, 2011
 Fixed a syncing problem with Newer builds of RapidWeaver
 
-####[RapidBlog 2.02]() - Feb 25, 2011
+####[RapidBlog 2.02](https://github.com/yourhead/rapidblog/raw/archive/downloads/RapidBlog_2.02.dmg) - Feb 25, 2011
 Fixes a nasty crasher
 Improves disqus commenting
 
-####[RapidBlog 2.01]()
+####[RapidBlog 2.01](https://github.com/yourhead/rapidblog/raw/archive/downloads/RapidBlog_2.01.dmg)
 This is version 2.01 -- that means I have put out so many improvements since 1.0 launch I ran out of numbers! That being said it's not a massive change over 1.98
 Converted to 'new style' disqus
 Fixed a problem editing remote posts
 Fixed a problem where an ampersand (&) would be mangled if it was in the title of a post
 
 
-####[Version 1.98]() - Nov 26, 2010
+####[Version 1.98](https://github.com/yourhead/rapidblog/raw/archive/downloads/RapidBlog_1.98.dmg) - Nov 26, 2010
 Free upgrade to all RapidBlog users
 Improved compatibility with RW5
 
 
-####[Version 1.96]() - Aug 1, 2010
+####[Version 1.96](https://github.com/yourhead/rapidblog/raw/archive/downloads/RapidBlog_1.96.dmg) - Aug 1, 2010
 Fixed a problem with summary view.
 
-####[Version 1.95]() - March 25, 2010
+####[Version 1.95](https://github.com/yourhead/rapidblog/raw/archive/downloads/RapidBlog_1.95.dmg) - March 25, 2010
 Fixed syncing problem with Blogger.
 
-####[Version 1.94]() - March 24, 2010
+####[Version 1.94](https://github.com/yourhead/rapidblog/raw/archive/downloads/RapidBlog_1.94.dmg) - March 24, 2010
 Fixed a problem where RapidBlog wouldn't load because of new Google elements.
 Fixed a problem with Disqus comment positioning.
 
-####[Version 1.93]() - Jan 18, 2010
+####[Version 1.93](https://github.com/yourhead/rapidblog/raw/archive/downloads/RapidBlog_1.93.dmg) - Jan 18, 2010
 Fixed a problem where RapidBlog would not save the registration information.
 
 
