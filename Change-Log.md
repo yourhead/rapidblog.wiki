@@ -1,5 +1,5 @@
 
-####[RapidBlog 2.06](https://github.com/yourhead/rapidblog/raw/archive/downloads/RapidBlog_2.06.dmg)
+####[RapidBlog 2.06](https://github.com/yourhead/rapidblog/raw/archive/downloads/rapidblog_2.06.dmg)
 Smallish bug fixes
 You can now control the 'summary' section from the Blogger web interface! Just set the 'page jump' where you want the summary to end (see here)
 
